@@ -73,7 +73,7 @@ streamlit run app.py
 
 **4️⃣ The app will open in your browser at:**
 
-http://localhost:8501
+[http://localhost:8501](https://financialinclutioninafrica.streamlit.app/)
 
 **📦 Project Files**
 File	Description
