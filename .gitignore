@@ -1,0 +1,12 @@
+
+# Jupyter
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+*.ipynb  
+
+
+# Large datasets
+*.zip
+*.rar
+*.tar
+*.7z
